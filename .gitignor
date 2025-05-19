@@ -1,0 +1,56 @@
+# Python cache dosyaları
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Sanal ortam klasörleri
+venv/
+env/
+.venv/
+.env/
+
+# IDE dosyaları
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Log ve geçici dosyalar
+*.log
+*.tmp
+*.bak
+*.swp
+
+# Jupyter Notebook checkpoint
+.ipynb_checkpoints/
+
+# OS (işletim sistemi) dosyaları
+.DS_Store
+Thumbs.db
+
+# gizli anahtarlar (eğer varsa)
+*.env
+*.key
+*.pem
+
+# pip cache ve paket dizinleri
+pip-wheel-metadata/
+build/
+dist/
+*.egg-info/
+
+# test çıktıları
+coverage/
+htmlcov/
+.tox/
+.noseids
+.pytest_cache/
+
+# database dosyaları
+*.sqlite3
+*.db
+
+# çıktı dosyaları
+*.out
+*.exe
+*.dll

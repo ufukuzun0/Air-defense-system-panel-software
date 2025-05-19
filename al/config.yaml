@@ -1,0 +1,10 @@
+path: C:\Users\UfukU\Desktop\çalışma\data_setimiz
+
+train: images\train # relative to path
+val: images\val # relative to path
+test: images\test # relative to path
+
+# Class Names
+names: ['blue_baloon', 'red_baloon']
+
+
