@@ -54,3 +54,29 @@ htmlcov/
 *.out
 *.exe
 *.dll
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+*.p12
+*.pfx
+*.ppk
+*.jks
+id_rsa
+id_ed25519
+credentials.json
+service-account*.json
+secrets.*
+.aws/
+.ssh/
+*.local.yaml
+*.local.json
+
+# Python tools and local output
+.coverage
+.coverage.*
+.mypy_cache/
+.ruff_cache/
+*.cache
+/al/runs/
